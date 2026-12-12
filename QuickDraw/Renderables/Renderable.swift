@@ -21,7 +21,7 @@ class Renderable {
     /// For the Undo menu
     var actionName: String { die() }
 
-    /// If the receiver has recieved a `mouseMoved(to:)` call since the last time `render()` was called, this will be `true`
+    /// If the receiver has received a `mouseMoved(to:)` call since the last time `render()` was called, this will be `true`
     private(set) var didUpdateSinceLastRender = false
 
     var autoRespondsToFill: Bool { true }
